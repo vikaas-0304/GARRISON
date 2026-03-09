@@ -1,0 +1,11 @@
+{
+  "brute_force_rule": {
+    "description": "Detect multiple failed login attempts from same IP",
+    "event_type": "failed_login",
+    "threshold": 5,
+    "time_window_minutes": 5,
+    "severity": "HIGH",
+    "mitre_tactic": "Credential Access",
+    "mitre_technique": "T1110 - Brute Force"
+  }
+}
